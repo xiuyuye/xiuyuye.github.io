@@ -93,9 +93,16 @@
     <strong>Xiuyu Ye</strong>,
     </div>
     <div class="periodical"><em> ITC 2026 </em></div>
-    <!-- <div class="links">
-      <a href="https://www.cs.purdue.edu/homes/hmaji/papers/BHMY25.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
-    </div>  -->
+        <div class="links">
+      <a href="https://masking-proof-atlas.ye151pui.chatgpt.site/"
+        class="btn btn-sm z-depth-0"
+        target="_blank"
+        style="font-size:12px;">WEB</a>
+      <a href="https://www.cs.purdue.edu/homes/hmaji/papers/BHMY25.pdf"
+        class="btn btn-sm z-depth-0"
+        target="_blank"
+        style="font-size:12px;">PDF</a>
+    </div>
   </div>
 </div>
 </li>
@@ -117,12 +124,15 @@
     </div>
     <div class="periodical"><em> ITC 2025.</em></div>
     <div class="links">
-      <!-- <a href="assets/files/HMNY25.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a> -->
-      <!-- <a href="https://github.com/yaoyao-liu/mnemonics" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a> -->
-      <!-- <a href="https://class-il.mpi-inf.mpg.de/mnemonics/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Project Page</a> -->
-      <!-- <a href="https://dblp.uni-trier.de/rec/conf/cvpr/LiuSLSS20.html?view=bibtex" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">BibTex</a> -->
-      <!-- <strong><i style="color:#e74d3c">Oral Presentation</i></strong>  -->
-    </div> 
+      <a href="https://evaluation-places-atlas.ye151pui.chatgpt.site/"
+        class="btn btn-sm z-depth-0"
+        target="_blank"
+        style="font-size:12px;">WEB</a>
+      <a href="assets/files/HMNY25.pdf"
+        class="btn btn-sm z-depth-0"
+        target="_blank"
+        style="font-size:12px;">PDF</a>
+    </div>
   </div>
 </div>
 </li>
