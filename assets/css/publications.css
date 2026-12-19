@@ -124,3 +124,14 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
   gap: 6px;
   margin: 3px 0 0;
 }
+
+.publications ol.bibliography li .links a.btn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  color: #39c;
+}
+
+.publications ol.bibliography li .links a.btn:hover {
+  text-decoration: underline;
+}

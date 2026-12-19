@@ -40,9 +40,16 @@
     <strong>Xiuyu Ye</strong>,
     </div>
     <div class="periodical"><em> Draft </em></div>
-    <!-- <div class="links">
-      <a href="https://arxiv.org/pdf/2609.08056" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
-    </div>  -->
+    <div class="links">
+      <a href="https://hamming-proof-atlas.ye151pui.chatgpt.site/#energy"
+        class="btn btn-sm z-depth-0"
+        target="_blank"
+        style="font-size:12px;">WEB</a>
+      <a href="https://arxiv.org/pdf/2609.08056"
+        class="btn btn-sm z-depth-0"
+        target="_blank"
+        style="font-size:12px;">PDF</a>
+    </div>
   </div>
 </div>
 </li>
@@ -61,9 +68,16 @@
     <strong>Xiuyu Ye</strong>,
     </div>
     <div class="periodical"><em> Draft </em></div>
-    <!-- <div class="links">
-      <a href="https://www.cs.purdue.edu/homes/hmaji/papers/BHMSY26b.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
-    </div>  -->
+    <div class="links">
+      <a href="https://hamming-proof-atlas.ye151pui.chatgpt.site/#leakage"
+        class="btn btn-sm z-depth-0"
+        target="_blank"
+        style="font-size:12px;">WEB</a>
+      <a href="https://www.cs.purdue.edu/homes/hmaji/papers/BHMSY26b.pdf"
+        class="btn btn-sm z-depth-0"
+        target="_blank"
+        style="font-size:12px;">PDF</a>
+    </div>
   </div>
 </div>
 </li>
